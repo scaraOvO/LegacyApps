@@ -1,9 +1,7 @@
-# OpenChat for iOS 6
+# Legacy Apps
 
-OpenChat 的 Safari 安装页。打开 [GitHub Pages](https://scaraovo.github.io/OpenChat/) 即可查看安装说明或下载 IPA。
+[软件下载站](https://scaraovo.github.io/LegacyApps/)提供 OpenChat 和 iFinder 的 Safari 安装与 IPA 下载。目标设备是运行 iOS 6.0 或更高版本的越狱 ARMv7 设备，需已安装 AppSync。
 
-站点只包含静态文件。发布新版时把 IPA 放进 `downloads/`，同步更新 `manifest.xml` 中的包 URL、Bundle ID 和构建号，再更新首页的版本号和下载链接。安装清单需要引用公开的 HTTPS URL。
+发布新版时，把 IPA 放进 `downloads/`，添加或更新 `manifests/` 中的 XML 清单，并更新首页的版本号和下载链接。清单里的 Bundle ID 和构建号需与 IPA 内的 Info.plist 一致。Safari 安装链接及清单资源需要公开的 HTTPS 地址。根目录的 `manifest.xml` 保留为 OpenChat 清单。
 
-OpenChat 1.3 面向 iOS 6.0 及以上的 ARMv7 设备。此安装包为临时签名，适用于已有越狱和 AppSync Unified 的设备。
-
-安装清单采用 Apple XML property list 格式。GitHub Pages 对 `.xml` 返回 XML 类型，因此使用这个扩展名。
+iFinder 下载区提供与 IPA 对应的第三方源码及重链接材料。
